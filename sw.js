@@ -1,7 +1,7 @@
 // Pets – service worker: rende l'app installabile e apribile offline.
 // Cambia il nome della cache a ogni aggiornamento: così l'iPhone capisce che c'è una versione nuova.
-const CACHE = "pets-13";
-const FILE = ["./", "index.html", "style.css", "qui-tema.css", "config.js", "core.js", "app.js", "installa.js", "bussola.js", "favicon-64.png", "apple-touch-icon.png", "icon-192.png", "logo-qui-pets-scuro.png", "logo-qui-pets-chiaro.png", "icon-512.png", "icon-maskable-512.png", "manifest.webmanifest"];
+const CACHE = "pets-14";
+const FILE = ["./", "index.html", "style.css", "colori-notturni.js", "qui-tema.css", "config.js", "core.js", "app.js", "installa.js", "bussola.js", "favicon-64.png", "apple-touch-icon.png", "icon-192.png", "logo-qui-pets-scuro.png", "logo-qui-pets-chiaro.png", "icon-512.png", "icon-maskable-512.png", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   // "reload": scarica i file dal sito, non dalla memoria del browser
